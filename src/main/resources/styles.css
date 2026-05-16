@@ -1,0 +1,265 @@
+/* Theme: basic-light (converted from JSON theme)
+   background: #FFFFFF
+   foreground: #1E1E1E
+   selection: #CFE3FF
+   lineHighlight: #F5F9FF
+   gutterBackground: #F7F7F7
+   gutterForeground: #888888
+   syntax: keyword=#0000FF string=#A31515 comment=#008000 number=#098658 function=#795E26 variable=#001080 type=#267F99 operator=#000000
+*/
+
+/* Global */
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 14pt;
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #1e1e1e;
+}
+
+/* Menu and toolbar */
+.menu-bar {
+    -fx-background-color: transparent;
+}
+.toolbar {
+    -fx-background-color: transparent;
+    -fx-padding: 8 10 8 10;
+}
+
+/* Buttons */
+.button {
+    -fx-padding: 6 14 6 14;
+    -fx-font-size: 14pt;
+    -fx-background-color: linear-gradient(to bottom, #ffffff, #f3f3f3);
+    -fx-border-color: #dddddd;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom, #fbfbfb, #efefef);
+}
+.button:pressed {
+    -fx-background-color: linear-gradient(to bottom, #efefef, #e0e0e0);
+}
+
+/* Toolbar separators */
+.separator {
+    -fx-padding: 0 8 0 8;
+}
+
+/* Editor (TextArea) */
+.text-area {
+    -fx-font-family: "Courier New", monospace;
+    -fx-font-size: 14pt;
+    -fx-text-fill: #1e1e1e;
+    -fx-control-inner-background: #ffffff;
+    -fx-highlight-fill: #cfe3ff; /* selection */
+    -fx-highlight-text-fill: #1e1e1e;
+    -fx-padding: 10;
+    -fx-border-color: #e6e6e6;
+}
+.text-area .content {
+    -fx-background-color: transparent;
+}
+
+/* Caret and selection */
+.text-area:focused {
+    -fx-caret-color: #2b2b2b;
+}
+
+/* Gutter (if present) */
+.gutter {
+    -fx-background-color: #f7f7f7;
+    -fx-text-fill: #888888;
+}
+
+/* Tables */
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e6e6e6;
+    -fx-font-size: 14pt;
+}
+.table-view .column-header {
+    -fx-background-color: #f5f9ff; /* line highlight like header */
+    -fx-padding: 8 6 8 6;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e1e1e;
+}
+.table-view .table-cell {
+    -fx-padding: 6 8 6 8;
+    -fx-border-color: transparent;
+}
+
+/* Token specific visuals */
+.token-keyword {
+    -fx-text-fill: #0000ff;
+    -fx-font-weight: bold;
+}
+.token-string {
+    -fx-text-fill: #a31515;
+}
+.token-comment {
+    -fx-text-fill: #008000;
+    -fx-font-style: italic;
+}
+.token-number {
+    -fx-text-fill: #098658;
+}
+.token-function {
+    -fx-text-fill: #795e26;
+}
+.token-variable {
+    -fx-text-fill: #001080;
+}
+.token-type {
+    -fx-text-fill: #267f99;
+}
+.token-operator {
+    -fx-text-fill: #000000;
+}
+
+/* Error / success panels */
+.error-panel {
+    -fx-border-color: #d32f2f;
+    -fx-background-color: #fff5f5;
+}
+.success-panel {
+    -fx-border-color: #ccffcc;
+    -fx-background-color: #f5fff5;
+}
+
+/* Status bar */
+.status-bar {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e6e6e6;
+    -fx-padding: 6 8 6 8;
+}
+
+/* SplitPane dividers subtle color */
+.split-pane .divider {
+    -fx-background-color: transparent;
+}
+
+/* ScrollPane content */
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+/* Small utilities */
+.title-label {
+    -fx-font-size: 14pt;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e1e1e;
+}
+/* Mini Pascal Lexer Application Stylesheet */
+
+/* Syntax Highlighting Styles (RichTextFX uses Text nodes, so use -fx-fill) */
+.syntax-highlighting-editor-pane .keyword,
+.keyword {
+    -fx-font-weight: bold;
+    -fx-fill: #0000ff;
+}
+
+.syntax-highlighting-editor-pane .operator,
+.operator {
+    -fx-font-weight: bold;
+    -fx-fill: #000000;
+}
+
+.syntax-highlighting-editor-pane .delimiter,
+.delimiter {
+    -fx-fill: #1e1e1e;
+}
+
+.syntax-highlighting-editor-pane .number,
+.number {
+    -fx-fill: #098658;
+}
+
+.syntax-highlighting-editor-pane .string,
+.string {
+    -fx-fill: #a31515;
+}
+
+.syntax-highlighting-editor-pane .comment,
+.comment {
+    -fx-fill: #008000;
+    -fx-font-style: italic;
+}
+
+/* Main UI Styles */
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+    -fx-font-size: 14pt;
+}
+
+.menu-bar {
+    -fx-padding: 0;
+    -fx-background-color: #f5f5f5;
+}
+
+.menu:hover {
+    -fx-background-color: #e8e8e8;
+}
+
+.button {
+    -fx-padding: 6 16 6 16;
+    -fx-font-size: 14pt;
+    -fx-background-color: #f0f0f0;
+    -fx-border-color: #cccccc;
+    -fx-border-radius: 3;
+}
+
+.button:hover {
+    -fx-background-color: #e0e0e0;
+}
+
+.button:pressed {
+    -fx-background-color: #d0d0d0;
+}
+
+.text-area {
+    -fx-font-family: "Courier New", monospace;
+    -fx-font-size: 14pt;
+    -fx-text-fill: #333333;
+    -fx-padding: 8;
+    -fx-control-inner-background: #f5f5f5;
+}
+
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #cccccc;
+}
+
+.table-view .column-header {
+    -fx-background-color: #f0f0f0;
+    -fx-padding: 6;
+    -fx-font-weight: bold;
+}
+
+.table-view .table-cell {
+    -fx-padding: 4;
+    -fx-border-color: #eeeeee;
+}
+
+.separator {
+    -fx-padding: 0 8 0 8;
+}
+
+.label {
+    -fx-text-fill: #333333;
+}
+
+.titled-pane > .title {
+    -fx-padding: 6;
+    -fx-background-color: #f0f0f0;
+}
+
+.error-panel {
+    -fx-border-color: #ffcccc;
+    -fx-background-color: #fff5f5;
+}
+
+.success-panel {
+    -fx-border-color: #ccffcc;
+    -fx-background-color: #f5fff5;
+}
